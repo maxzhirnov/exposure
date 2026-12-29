@@ -1,0 +1,30 @@
+{
+  "name": "exposure-local",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node build.mjs --serve",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "6.0.1",
+    "@fontsource-variable/space-grotesk": "6.0.1",
+    "@fontsource/ibm-plex-mono": "6.0.1",
+    "@fontsource/instrument-serif": "6.0.0",
+    "esbuild": "0.28.2",
+    "exifr": "7.1.3",
+    "fflate": "0.8.4",
+    "heic-to": "1.6.7",
+    "prettier": "3.10.3",
+    "topojson-client": "3.1.0",
+    "world-atlas": "2.0.2"
+  },
+  "devDependencies": {
+    "piexifjs": "1.0.6"
+  }
+}
